@@ -1,0 +1,1 @@
+<resources><string name="desc">ShizuPersist: after a reboot, turns Wireless debugging back on (silently if it is device owner, otherwise by tapping the switch once), waits for Shizuku to open port 5555, and logs every step in its window. It only acts once per boot.</string></resources>
