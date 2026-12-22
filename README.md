@@ -23,6 +23,11 @@ Android itself only starts Wireless debugging while the phone is connected to a 
    - Add your accounts back, re-enable anything you disabled.
    - To undo: hold **Release device owner** in the app, then uninstall normally.
 
+## Tested on
+- Google Pixel 11 Pro XL, Android 18 beta 2: device owner, silent, chain up after every reboot
+- Samsung Galaxy A16 (SM-A166U), Android 17 / One UI: device owner, Shizuku back with 5555 two minutes after boot, no taps
+- Motorola moto g play 2026, Android 16: accessibility tap fallback (no device owner)
+
 ## Requirements
 Android 11 (API 30) or newer. Older Android has no Wireless debugging.
 
