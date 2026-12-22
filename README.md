@@ -35,4 +35,6 @@ Android 11 (API 30) or newer. Older Android has no Wireless debugging.
 `ANDROID_SDK=/path/to/sdk ./build.sh [keystore] [password-file]` (no Gradle needed).
 
 ## Credits
-By AtoZ0to90to9AtoZ, with Olaf and crew. Cat: Maggie. Uses only public Android APIs; Shizuku is by RikkaApps.
+Idea, testing and direction: **AtoZ0to90to9AtoZ**.
+Built with his AI crew: **Olaf** (Claude: code, boot-chain debugging), **Big Dog** (Claude: tower, captures, test plans), **Spare** (Claude: checks), **Duet** (Claude), **Marcellus** (ChatGPT) and **Rupert** (Claude on the Pixel itself, the backup watchdog that made the first no-tap reboots work).
+Cat: Maggie. Uses only public Android APIs; Shizuku is by RikkaApps.
