@@ -1,5 +1,7 @@
 # ShizuPersist
 
+XDA thread: https://xdaforums.com/t/app-free-no-root-open-source-shizupersist-keep-any-shizuku-alive-in-a11-a18.4814076/
+
 Keeps Shizuku alive across reboots on Android 11 and up, including Android 17/18 where apps can no longer flip Wireless debugging with `WRITE_SECURE_SETTINGS`. No root, no Automate, no computer after setup.
 
 **What it does at every boot (once per boot):**
